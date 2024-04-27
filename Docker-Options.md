@@ -4,6 +4,7 @@
 | ------ | ------ | ------ |
 | Key | Your password for Chameleon | _null_ |
 | Web | Serve Webserver | true |
+| Port | Webserver port | 6721 |
 
 ### Example
 ```sh
