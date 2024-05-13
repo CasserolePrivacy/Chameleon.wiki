@@ -5,7 +5,7 @@
 | Key | Your password for Chameleon | _null_ |
 | Web | Serve Webserver | true |
 | Port | Webserver port | 6721 |
-| Telemetry | Opt-in to sentry telemetry | false |
+| Telemetry | Opt-in to [Sentry](https://sentry.io) telemetry | false |
 | Debug | Enable Verbose output | false |
 
 ### Example
