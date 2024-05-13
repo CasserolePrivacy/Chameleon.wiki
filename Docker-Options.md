@@ -5,8 +5,10 @@
 | Key | Your password for Chameleon | _null_ |
 | Web | Serve Webserver | true |
 | Port | Webserver port | 6721 |
+| Telemetry | Opt-in to sentry telemetry | false |
+| Debug | Enable Verbose output | false |
 
 ### Example
 ```sh
-docker run -e key=pasta -e web=false -p 6721:6721 ghcr.io/casseroleprivacy/chameleon
+docker run -e key=pasta -e web=false -e telemetry=true -p 6721:6721 ghcr.io/casseroleprivacy/chameleon
 ```
